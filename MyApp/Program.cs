@@ -9,6 +9,8 @@ using MyApp.Components;
 using MyApp.Components.Account;
 using MyApp.ServiceInterface;
 
+MyApp.AppHost.RegisterKey();
+
 var builder = WebApplication.CreateBuilder(args);
 
 var services = builder.Services;
